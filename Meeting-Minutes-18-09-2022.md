@@ -7,6 +7,7 @@
 - Kevin Rwigamba (KR)
 - Fida Inthesar (FI)
 - Yason Bedoshvili (YB)
+- Wassim Nijaoui (WN)
 
 # Discussions
 
