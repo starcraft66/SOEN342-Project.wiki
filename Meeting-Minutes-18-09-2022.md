@@ -8,6 +8,7 @@
 - Fida Inthesar (FI)
 - Yason Bedoshvili (YB)
 - Wassim Nijaoui (WN)
+- Jean-Claude Abou-Elias (JCAE)
 
 # Discussions
 
