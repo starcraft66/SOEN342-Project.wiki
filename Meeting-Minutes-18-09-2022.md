@@ -4,6 +4,7 @@
 
 **Participants**:
 - Tristan Gosselin-Hane (TGH)
+- Kevin Rwigamba
 
 # Discussions
 
