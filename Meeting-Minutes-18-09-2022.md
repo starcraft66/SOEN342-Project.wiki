@@ -6,6 +6,7 @@
 - Tristan Gosselin-Hane (TGH)
 - Kevin Rwigamba (KR)
 - Fida Inthesar (FI)
+- Yason Bedoshvili (YB)
 
 # Discussions
 
