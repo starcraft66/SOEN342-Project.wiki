@@ -5,6 +5,7 @@
 **Participants**:
 - Tristan Gosselin-Hane (TGH)
 - Kevin Rwigamba
+- Fida Inthesar (FI)
 
 # Discussions
 
