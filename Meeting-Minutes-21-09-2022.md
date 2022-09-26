@@ -1,4 +1,8 @@
-# Meeting Subject
+# Sprint 1
+
+## **Team_Greg_Sprint1_1_18_09_2022**
+
+Meeting Subject
 
 **Meeting Date**: 21-09-2022 (duration 3 hours)
 
@@ -8,9 +12,9 @@
 - Jean-Claude Abou-Elias (JCAE)
 - Fida Inthesar (FI)
 
-# Discussions
+Discussions
 
-- We met in the library today to discuss the part 1 and part 2 of the project.
+- We met in the library today to discuss part 1 and part 2 of the project.
 
 - We compared three educational platforms: Grade Savers, SOS Tutoring, and Mech Bros for part one.
 
@@ -21,11 +25,11 @@
 - We have started an abstract for the project.
 
 
-# Conclusion
+Conclusion
 
 - Part 1 and part 2 were completed during the meeting.
 
-# Actions for next meeting
+Actions for next meeting
 
 - Complete the meeting minutes
 
