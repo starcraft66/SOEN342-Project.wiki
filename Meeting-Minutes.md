@@ -4,7 +4,7 @@
 
 Meeting Subject: Start and discuss the project.
 
-**Meeting Date**: 18-09-2022
+**Meeting Date**: 18-09-2022 Greg Minutes Facilitator: Tristan Gosselin-Hane
 
 **Participants**:
 - Tristan Gosselin-Hane (TGH)
@@ -36,7 +36,7 @@ Actions for the next meeting
 
 Meeting Subject: To work on parts 1 and 2.
 
-**Meeting Date**: 21-09-2022 (duration 3 hours)
+**Meeting Date**: 21-09-2022 (duration 3 hours) Greg Minutes Facilitator: Yason Bedoshvili
 
 **Participants**:
 - Tristan Gosselin-Hane (TGH)
