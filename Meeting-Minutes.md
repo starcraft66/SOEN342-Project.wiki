@@ -71,36 +71,39 @@ Actions for the next meeting
 
 ## **Team_Greg_Sprint2_1_12_10_2022**
 
-Meeting Subject: To work on parts 1 and 2.
+Meeting Subject: To discuss and plan how to work on phase 2.
 
-**Meeting Date**: 21-09-2022 (duration 3 hours) Greg Minutes Facilitator: Yason Bedoshvili
+**Meeting Date**: 12-10-2022 (duration 2 hours) Greg Minutes Facilitator: Yason Bedoshvili
 
 **Participants**:
 - Tristan Gosselin-Hane (TGH)
 - Yason Bedoshvili (YB)
 - Jean-Claude Abou-Elias (JCAE)
 - Fida Inthesar (FI)
+- Kevin Rwigamba (KR)
+- Krishnna Shanmugam (KS)
+- Brayden Tsitirides (BT)
+- Ricky Jr Mungcal (RJM)
 
 Discussions
 
-- We met in the library today to discuss part 1 and part 2 of the project.
+- We met on discord today to discuss phase 2.
 
-- We compared three educational platforms: Grade Savers, SOS Tutoring, and Mech Bros for part one.
+- We went through the vision document and discussed all the sections.
 
-- We created our own educational platform E-Academy.
+- We opened two discussions on the git hub: 1) Problem definition and 2) Solutions and expected platforms to be used.
 
-- We added 3 types of users with features.
-
-- We have started an abstract for the project.
+- We added new features to our educational platform.
 
 
 Conclusion
 
-- Part 1 and part 2 were completed during the meeting.
+- YB will complete the meeting minutes.
+- The team will meet in the library on Wednesday 19th of October to complete phase 2.
 
 Actions for the next meeting
 
-- Complete the meeting minutes
+- To schedule a meeting with TA to ask questions about phase 2.
 
-- Members of the team who did not participate in the meeting will finish the abstract.
+- To read again phase 1 and participate in discussions about new ideas on the git hub during the weekend.
 
