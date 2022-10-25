@@ -105,5 +105,52 @@ Actions for the next meeting
 
 - To schedule a meeting with TA to ask questions about phase 2.
 
-- To read again phase 1 and participate in discussions about new ideas on the git hub during the weekend.
+- To read phase 1 again and participate in discussions about new ideas on the git hub during the weekend.
+
+
+## **Team_Greg_Sprint2_2_19_10_2022**
+
+Meeting Subject: To discuss details and our platform according to the requirements of phase 2.
+
+**Meeting Date**: 19-10-2022 (duration 3 hours) Greg Minutes Facilitator: Yason Bedoshvili
+
+**Participants**:
+- Tristan Gosselin-Hane (TGH)
+- Yason Bedoshvili (YB)
+- Jean-Claude Abou-Elias (JCAE)
+- Fida Inthesar (FI)
+- Kevin Rwigamba (KR)
+- Krishnna Shanmugam (KS)
+- Ricky Jr Mungcal (RJM)
+
+Discussions
+
+- We met in the library to discuss phase 2.
+
+- We went through the vision document and wrote the introduction.
+
+- Jean-Claude (JCAE) proposed his vision for functional features of our platform.
+
+- We added new stakeholders to our platform and agreed on the functions of our platform.
+
+
+Conclusion
+
+- YB will complete the meeting minutes.
+- The team will meet in the library on Wednesday 26th of October to complete phase 2.
+
+Actions for the next meeting
+
+- To schedule a meeting with TA to ask questions about phase 2.
+- 2.1: Problem statement - BT
+- 2.2: Product position statement - BT
+- 3.1: Stakeholder summary - JCAE
+- 3.2: User summary - JCAE
+- 3.3: User environment - KS
+- 3.4: Stakeholder or user needs - FI
+- 4: Product overview - YB
+- 5: We will do this one next week in person
+- 6: Risks and feasibility - KR
+- 7: 7: Use-case Diagram - TGH
+
 
