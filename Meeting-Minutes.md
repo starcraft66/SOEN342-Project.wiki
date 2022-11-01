@@ -153,4 +153,49 @@ Actions for the next meeting
 - 6: Risks and feasibility - KR
 - 7: 7: Use-case Diagram - TGH
 
+## **Team_Greg_Sprint2_3_26_10_2022**
+
+Meeting Subject: To discuss details and our platform according to the requirements of phase 2.
+
+**Meeting Date**: 26-10-2022 (duration 3.5 hours) Greg Minutes Facilitator: Yason Bedoshvili
+
+**Participants**:
+- Tristan Gosselin-Hane (TGH)
+- Yason Bedoshvili (YB)
+- Fida Inthesar (FI)
+
+Discussions
+
+- We met in the library to complete phase 2.
+
+- We completed 2.1: Problem statement.
+
+- We completed 2.2: Product position statement.
+
+- We completed 3.1: Stakeholder summary.
+
+- We completed 3.2: User summary.
+
+- We completed 3.4: Stakeholder or user needs.
+
+- We completed 4: Product overview.
+
+- We completed 6(table) and Kevin completed the rest: Risks and feasibility.
+
+- We completed 4: Product overview.
+
+- We completed 7: Use-case Diagram.
+
+
+Conclusion
+
+- YB will complete the meeting minutes.
+- The team will finish the remaining parts.
+
+Actions for the next meeting
+
+- 3.3: User environment 
+- 4.2: Dependencies
+- 5: Product Features
+
 
