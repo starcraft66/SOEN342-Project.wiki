@@ -198,4 +198,40 @@ Actions for the next meeting
 - 4.2: Dependencies
 - 5: Product Features
 
+# Sprint 3
 
+## **Team_Greg_Sprint3_1_16_11_2022**
+
+Meeting Subject: To discuss and plan how to work on phase 3.
+
+**Meeting Date**: 16-11-2022 (duration 2 hours) Greg Minutes Facilitator: Yason Bedoshvili
+
+**Participants**:
+- Tristan Gosselin-Hane (TGH)
+- Yason Bedoshvili (YB)
+- Jean-Claude Abou-Elias (JCAE)
+- Kevin Rwigamba (KR)
+- Krishnna Shanmugam (KS)
+
+Discussions
+
+- We met in the library to discuss phase 3.
+
+- We went through the final phase and discussed all the sections.
+
+- We discussed our presentation and we started slides in PowerPoint.
+
+- We discussed how we will visualize our e-platform.
+
+
+Conclusion
+
+- YB will complete the meeting minutes.
+
+- The team will schedule the next meeting.
+
+Actions for the next meeting
+
+- To schedule a meeting with TA to ask questions about phase 3.
+
+- The team will work in PowerPoint and prepare for the presentation.
