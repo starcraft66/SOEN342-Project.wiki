@@ -235,3 +235,36 @@ Actions for the next meeting
 - To schedule a meeting with TA to ask questions about phase 3.
 
 - The team will work in PowerPoint and prepare for the presentation.
+
+## **Team_Greg_Sprint3_2_28_11_2022**
+
+Meeting Subject: To discuss and plan how to work on phase 3.
+
+**Meeting Date**: 28-11-2022 (duration 2 hours and a half) Greg Minutes Facilitator: Yason Bedoshvili
+
+**Participants**:
+- Tristan Gosselin-Hane (TGH)
+- Yason Bedoshvili (YB)
+- Brayden Tsitirides (BT)
+
+Discussions
+
+- We met in the library to start GUI.
+
+- We have discussed the style and design of GUI.
+
+- We created the main page of our platform and a template for the other pages.
+
+
+Conclusion
+
+- YB will complete the meeting minutes.
+
+- The team will work on the other pages of GUI.
+
+Actions for the presentation
+
+- The team will work in PowerPoint to design slides.
+
+- The team will prepare for the presentation.
+
